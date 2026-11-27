@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+.taste-skill/
+shots/
+# the guard list holds real data and must never be committed
+scripts/banned.local.txt
+preview/

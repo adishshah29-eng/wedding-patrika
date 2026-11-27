@@ -1,0 +1,10 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/:route(marathi|gujarati|tamil|punjabi|bengali|telugu|kannada|malayali|rajasthani|sikh|sindhi|bihari)", "destination": "/routes/:route" }
+  ],
+  "headers": [
+    { "source": "/(engine|art|data|landing)/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600" }] }
+  ]
+}

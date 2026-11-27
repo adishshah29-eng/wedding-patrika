@@ -1,0 +1,11 @@
+{
+  "name": "shubh-patrika",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "shells": "node scripts/make-shells.mjs",
+    "check": "node scripts/check-mock.mjs",
+    "shoot": "node scripts/shoot-all.mjs"
+  }
+}
